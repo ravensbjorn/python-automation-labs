@@ -2,7 +2,7 @@
 #!/usr/bin/env python3
 """
 RAVENSBJORN ANDROID CONTROL CENTER by manuel prime
-Version: 1.0 Starting Edition
+Version: 1.1 win Edition
 
 Terminal interface for Android Debug Bridge (ADB) and Fastboot.
 Dependencies: Python 3 standard library, adb, fastboot.
@@ -18,7 +18,7 @@ import textwrap
 
 
 APP_NAME = "RAVENSBJORN ANDROID CONTROL CENTER"
-VERSION = "1.0"
+VERSION = "1.1"
 
 
 # ---------------------------------------------------------
