@@ -93,3 +93,16 @@ may require additional compatibility work and testing.
 ---
 
 **Ravensbjorn — Intelligent Speed.**
+
+
+## Windows installation
+
+**Experimental — not yet tested on Windows.**
+
+1. Install Python 3 and Android SDK Platform Tools.
+2. Ensure `adb` and `fastboot` are available in PATH.
+3. Run `install.cmd` from this directory.
+4. Launch using the generated `Ravensbjorn.cmd` file.
+
+The installer creates an isolated Python environment and installs
+`windows-curses` for terminal interface compatibility.
